@@ -15,6 +15,7 @@ export const metadata = {
 const poppins = Poppins({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
+  variable: "--font-poppins",
 });
 export default function RootLayout({
   children,
@@ -30,7 +31,7 @@ export default function RootLayout({
       */}
       <head />
 
-      <body className={`${poppins.className}`}>
+      <body className={`${poppins.variable} font-sans`}>
         <Script src="/api/env" strategy={"beforeInteractive"}></Script>
         <Provider>{children}</Provider>
       </body>

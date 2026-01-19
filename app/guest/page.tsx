@@ -230,9 +230,9 @@ return (
         
 
         {/* Hero Section */}
-        <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+        <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-4">
           {/* Left Hero */}
-          <div className="lg:col-span-2 relative bg-[#3D6C88] rounded-2xl text-white p-8 overflow-hidden flex flex-col justify-center">
+          <div className="lg:col-span-3 relative bg-[#3D6C88] rounded-2xl text-white p-8 overflow-hidden flex flex-col justify-center">
             <div className="z-10">
               <h2 className="text-4xl md:text-5xl font-bold leading-tight">
                 Your<br />Everything<br />Pet Needs
@@ -251,22 +251,6 @@ return (
           </div>
 
           {/* Right Promo */}
-          <div className="bg-[#1AB1A3] text-white rounded-2xl p-8 flex flex-col justify-between">
-            <div>
-              <h3 className="text-2xl font-bold mb-2">Get 10% Discount</h3>
-              <p className="text-sm">
-                Only for our Pro Plan dry foods and our wet ones.
-              </p>
-            </div>
-            <div className="mt-4 flex justify-center">
-              <Image
-                src={proplan}
-                alt="ProPlan Promo"
-                width={200}
-                height={120}
-              />
-            </div>
-          </div>
         </section>
 
         {/* Feature Cards */}

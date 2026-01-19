@@ -246,9 +246,9 @@ return (
         </div>
 
         {/* Hero Section */}
-        <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+        <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-4">
           {/* Left Hero */}
-          <div className="lg:col-span-2 relative bg-[#3D6C88] rounded-2xl text-white p-8 overflow-hidden flex flex-col justify-center">
+          <div className="lg:col-span-3 relative bg-[#3D6C88] rounded-2xl text-white p-8 overflow-hidden flex flex-col justify-center">
             <div className="z-10">
               <h2 className="text-4xl md:text-5xl font-bold leading-tight">
                 Your<br />Everything<br />Pet Needs
@@ -267,7 +267,6 @@ return (
           </div>
 
           {/* Right Promo */}
-          <AdsCarousel />
         </section>
 
         {/* Feature Cards */}
@@ -374,7 +373,7 @@ return (
           </div>
         
         {/* Ads 2 */}
-        <div className="pt-24 r max-w-screen-xl mx-auto">
+        <div className="pt-8 r max-w-screen-xl mx-auto">
         <Image 
           src={CAds1}
           alt='header'
@@ -384,7 +383,7 @@ return (
         </div>
 
         {/* Doctor */}
-        <div className="flex flex-col md:flex-row max-w-6xl mx-auto mt-10 overflow-hidden gap-6 h-full">
+        <div className="flex flex-col md:flex-row max-w-8xl h-[75vh] mx-auto overflow-hidden gap-4">
           {/* KIRI - List tetap sama seperti sebelumnya */}
           <div className="bg-[#96C6CF] w-full md:w-1/2 p-6 flex flex-col rounded-xl">
             {/* <h2 className="text-white text-3xl font-bold mb-6 text-center">Doctor List</h2> */}
@@ -438,7 +437,7 @@ return (
         </div>
 
           {/* Ads 3 */}
-        <div className="pt-24 r max-w-screen-xl mx-auto">
+        <div className="pt-8 r max-w-screen-xl mx-auto">
         <Image 
           src={CAds2}
           alt='header'
@@ -448,9 +447,9 @@ return (
         </div>
 
         {/* Grooming */}
-        <div className="flex flex-col md:flex-row max-w-6xl mx-auto mt-10 overflow-hidden">
+        <div className="flex flex-col md:flex-row max-w-8xl h-[75vh] mx-auto mt-2 overflow-hidden">
           {/* LEFT - GRID GAMBAR */}
-          <div className="bg-white w-full md:w-1/2 p-6 grid grid-cols-2 gap-4 place-items-center">
+          <div className="bg-white w-full md:w-1/2 pb-32 pr-32 pl-32 grid grid-cols-2 gap-4 place-items-center">
             <Image src={dawg1} alt="Grooming 1" className="rounded-2xl w-full h-auto object-cover" />
             <Image src={dawg2} alt="Grooming 2" className="rounded-2xl w-full h-auto object-cover" />
             <Image src={dawg3} alt="Grooming 3" className="rounded-2xl w-full h-auto object-cover" />
@@ -498,7 +497,7 @@ return (
         </div>
 
         {/* Ads 3 */}
-        <div className="pt-24 r max-w-screen-xl mx-auto">
+        <div className="pt-8 r max-w-screen-xl mx-auto">
         <Image 
         src={CAds3}
         alt='header'
@@ -508,9 +507,9 @@ return (
         </div>
 
         {/* Hotel */}
-        <div className="flex flex-col md:flex-row max-w-6xl mx-auto mt-10 overflow-hidden">
+        <div className="flex flex-col md:flex-row max-w-8xl h-[75vh] mx-auto mt-2 overflow-hidden">
           {/* LEFT - GRID GAMBAR */}
-          <div className="bg-white w-full md:w-1/2 p-6 grid grid-cols-2 gap-4 place-items-center">
+          <div className="bg-white w-full md:w-1/2 pb-32 pr-32 pl-32 grid grid-cols-2 gap-4 place-items-center">
             <Image src={dawg1} alt="Grooming 1" className="rounded-2xl w-full h-auto object-cover" />
             <Image src={dawg2} alt="Grooming 2" className="rounded-2xl w-full h-auto object-cover" />
             <Image src={dawg3} alt="Grooming 3" className="rounded-2xl w-full h-auto object-cover" />

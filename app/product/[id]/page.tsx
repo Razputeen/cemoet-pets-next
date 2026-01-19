@@ -4,17 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowLeft, ShoppingCart, Heart, Share2, Star } from "lucide-react";
-import { Poppins } from "next/font/google";
 import Navbar from "#/app/components/Navbar/page";
 import { useRouter } from "next/navigation";
 import PayButtonOne from "#/app/components/checkoutone/page";
-
-// Font Poppins
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-poppins",
-});
 
 // Type Definitions
 type Product = {
@@ -217,7 +209,7 @@ export default function ProductDetail({ params }: { params: { id: string } }) {
   }
 
   return (
-    <div className={`${poppins.className} bg-gray-50 min-h-screen`}>
+    <div className="font-sans bg-gray-50 min-h-screen">
       <Navbar />
       <main className="max-w-7xl mx-auto py-12 px-4 space-y-12">
         {/* Back Button */}
